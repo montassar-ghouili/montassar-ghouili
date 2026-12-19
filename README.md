@@ -33,6 +33,6 @@ With **10+ years of experience** in software validation and quality assurance ac
 ---
 
 #### 📫 Let's Connect
-- **LinkedIn:** [linkedin.com/in/montassar-ghouili-350175233](https://www.linkedin.com/in/montassar-ghouili-350175233)
+- **LinkedIn:** [linkedin.com/in/montassar-ghouili-350175233](https://www.linkedin.com/in/montassar-ghouili-qa)
 - **Email:** ghouilimontassar@proton.me
 
