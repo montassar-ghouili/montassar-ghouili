@@ -1,4 +1,3 @@
-markdown
 ### Hi there, I'm Montassar Ghouili 👋
 
 **Senior QA Engineer | Test Automation | Software Validation**  
@@ -27,12 +26,13 @@ With **10+ years of experience** in software validation and quality assurance ac
 
 #### 📌 Featured Repositories
 - 🔹 **[Automation-2025](https://github.com)** – End-to-end test automation suite and practical QA scenarios (2025).
-- 🔹 **[sélénium-Java](https://github.com)** – Automated UI test scenarios built with Java & Selenium WebDriver.
+- 🔹 **[sélénium-java](https://github.com)** – Automated UI test scenarios built with Java & Selenium WebDriver.
 - 🔹 **[cypress-demo](https://github.com)** – Modern web end-to-end testing scripts using Cypress.
-- 🔹 **[robot-demo](https://github.com)** – Keyword-driven test automation examples with Robot Framework.
+- 🔹 **[robot-démo](https://github.com)** – Keyword-driven test automation examples with Robot Framework.
 
 ---
 
 #### 📫 Let's Connect
-- **LinkedIn:** [https://linkedin.com](https://linkedin.com)
+- **LinkedIn:** [linkedin.com/in/montassar-ghouili-350175233](https://www.linkedin.com/in/montassar-ghouili-350175233)
 - **Email:** ghouilimontassar@proton.me
+
